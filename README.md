@@ -42,3 +42,19 @@ Por ultimo se ejecuta el programa completo desde la terminal raiz del proyecto
 ```bash
 python main.py
 ```
+
+### 3. Notas finales sobre la ejecucion y la visualizacion de las graficas
+
+- En la primera ejecución pysentimiento descargará automáticamente los pesos del modelo en español desde Hugging Face, por lo que tardará unos minutos adicionales solo la primera vez.
+
+- Los gráficos generados al finalizar, se crearán y guardarán automáticamente en la carpeta salidas/ las siguientes visualizaciones:
+
+    top_15_terminos_negativos.png
+
+    terminos_por_area_tfidf.png
+
+    sentimientos_pysentimiento.png
+
+    sentimientos_por_area.png
+
+- Al ser GitHub Codespaces un entorno sin interfaz gráfica las ventanas emergentes de Matplotlib no se despliegan en pantalla, pero todos los gráficos se generan y guardan normalmente dentro de salidas/ para su visualización directa en el editor.
