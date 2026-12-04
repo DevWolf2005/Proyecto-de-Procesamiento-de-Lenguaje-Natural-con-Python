@@ -65,8 +65,9 @@ def limpiar_dataframe(df: pd.DataFrame, columna_texto: str = "comentario", n_mue
     ]
 
     print("\n=== 2. LIMPIEZA Y LEMATIZACIÓN (MUESTRA COMPARATIVA) ===")
-    tabla_comparativa = df_limpio[[columna_texto, "comentario_limpio"]].head(n_muestras)
-    print(tabla_comparativa.to_string(index=False))
+    for i, fila in df_limpio[["comentario", "comentario_limpio"]].head(5).iterrows():
+        print(f"\n[{i}] Original : {fila['comentario']}")
+        print(f"    Limpio   : {fila['comentario_limpio']}")
 
     return df_limpio
 
